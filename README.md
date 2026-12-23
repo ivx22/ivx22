@@ -10,7 +10,7 @@ I'm into tech in general, and a lot of my time goes into security: taking mobile
 
 <a href="https://github.com/ivx22/ibyte-public"><img src="assets/ibyte.svg" width="100%" alt="iByte: an all-in-one automation suite for real iPhones, built on XCUITest and Appium, with an inspector, recorder, run queue and HTML reports. More tools are on the way."></a>
 
-<a href="https://github.com/ivx22/encore"><img src="assets/encore.svg" width="100%" alt="Encore: a Firefox extension that puts any song in a live stadium, club or tunnel. Pick a venue, move your seat and add a real crowd, with an Auto mode, pitch, speed, loops and a studio."></a>
+<a href="https://github.com/ivx22/encore"><img src="assets/encore.svg" width="100%" alt="Encore: a Firefox and Chrome extension that puts any song in a live stadium, club or tunnel. Pick a venue, move your seat and add a real crowd, with an Auto mode, pitch, speed, loops and a studio."></a>
 
 **Moving in.** Most of my projects still live in private repos. I'm bringing them over one at a time, once they're tidy enough to share.
 
